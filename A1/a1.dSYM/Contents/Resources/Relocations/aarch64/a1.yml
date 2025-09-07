@@ -1,0 +1,12 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     a1
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _checkInvalidCase, symObjAddr: 0x0, symBinAddr: 0x10000323C, symSize: 0x1DC }
+  - { offsetInCU: 0x41, offset: 0x41, size: 0x8, addend: 0x0, symName: _checkInvalidCase, symObjAddr: 0x0, symBinAddr: 0x10000323C, symSize: 0x1DC }
+  - { offsetInCU: 0x103, offset: 0x103, size: 0x8, addend: 0x0, symName: _findroots, symObjAddr: 0x1DC, symBinAddr: 0x100003418, symSize: 0x1BC }
+  - { offsetInCU: 0x1D0, offset: 0x1D0, size: 0x8, addend: 0x0, symName: _parseFile, symObjAddr: 0x398, symBinAddr: 0x1000035D4, symSize: 0x154 }
+  - { offsetInCU: 0x289, offset: 0x289, size: 0x8, addend: 0x0, symName: _sort_children, symObjAddr: 0x4EC, symBinAddr: 0x100003728, symSize: 0x18C }
+  - { offsetInCU: 0x32B, offset: 0x32B, size: 0x8, addend: 0x0, symName: _print_hierarchy_single_root, symObjAddr: 0x678, symBinAddr: 0x1000038B4, symSize: 0x2B8 }
+  - { offsetInCU: 0x415, offset: 0x415, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x930, symBinAddr: 0x100003B6C, symSize: 0x358 }
+...
